@@ -1,13 +1,13 @@
 Tere tulemast prygi_sort_1 wikisse!
 
 Päeva analüüs:
-Tutvusime
-Valisime teema
-Analüüsisime teemat ja probleeme mis sellega seonduvad
-Otsisime infot erinevatest allikatest
-GitHubi tutvustamine
-Hakkasime WireFramei / WebFlow ehk erinevaid vaateid planeerima 
-Tutvusime Figmaga, alustasime disainiga 
+* Tutvusime
+* Valisime teema
+* Analüüsisime teemat ja probleeme, mis sellega seonduvad
+* Otsisime infot erinevatest allikatest
+* GitHubi tutvustamine
+* Hakkasime WireFrame'i / WebFlow ehk erinevaid vaateid planeerima 
+* Tutvusime Figmaga, alustasime disainiga 
 
 Teema mis me valisime: Prügi sorteerimine
 Leidsime, et me kõik oleme natukene rohkem kursis prügi sorteerimisega kui teise teema valikuga, mis oleks olnud Beebide ja väikelaste esmaabi.
