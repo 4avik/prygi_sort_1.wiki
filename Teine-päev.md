@@ -20,3 +20,4 @@ Teise päeva analüüs:
 
 * Otsisime erinevate toodete kohta infot ja lisasime need search bar´i
 
+* Õppisime kuidas koodi kloonida
