@@ -6,7 +6,7 @@ Teise päeva analüüs:
 
 * Õppisime Figmat kasutama
 
-* Tegime search bar´i, burger menu, linkidega list´i
+* Tegime search bar´i, burger menu, linkidega listi
 
 * Koostasime värvivaliku
 
