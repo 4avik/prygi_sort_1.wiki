@@ -27,17 +27,20 @@ Pilte analüüsist ja              mõttetööst
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/7a55e115-b004-4462-91fc-7427f8054e95)
 
 * Tõime lauale erinevad ideed, mida antud teemas võiks käsitleda, esimese sõela läbinud teemad tegime väiksemateks juppideks.
-* Sorteerimise põhimõtted, reeglid, teadlikkus
+* Sorteerimise põhimõtted, reeglid, kuhu viia - need jäid sõelale, sest ühiseks märksõnaks on neil teadlikkus.
 * Eestis pole toimivat äppi prügi sorteerijale (RagnCycle ei toimi osades android telefonides, juba mitu aastat arendusjärgus olev projekt).
-* Valdadel on erinevad eeskirjad jäätmekäitluseks
+* Valdadel on erinevad eeskirjad jäätmekäitluseks.
 * Prügivedajate lehtedel olevad sorteerimisjuhendid on ebaühtlased, vasturääkivad, erineva tasemega.
 
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/88228a61-f69f-4a98-84b0-f11b088be8be)
 
+* Äpp koondaks üleriigiliselt erinevad teemad prügi sorteerimisest, mille kohta hetkel on tülikas infot otsida.
 * Äpis peaks olema otsing konkreetse toote pakendi kohta, otsustasime jätta ainult toidupakendid.
+* Peaks saama otsida nii üldisemalt (nt kommipaber, salatikarp) kui ka täpsemalt konkreetse toote järgi (nt Tere kohuke).
 * Tulevikus võiks olla seotud ka QR koodiga, ilmselt vajaks see seadusemuudatust.
-* Üldine nimekiri eri jäätmeliikide sorteerimise kohta, kust inimene saab ise otsida, mida konkreetselt vaja utiliseerida on.
-* Lisada juurde lingid KOVide jäätmekäitluseeskirjadest
+* Üldine nimekiri eri jäätmeliikide sorteerimise kohta, kust inimene saab ise otsida, mida konkreetselt vaja utiliseerida on (nt kuhu viia akud, diivan, eterniit jne).
+* Inimese asukoha järgi saaks äpp soovitada lähimaid jäätmejaamu, taarapunkte, avalikke konteinereid jne.
+* Lisada juurde lingid KOVide jäätmekäitluseeskirjadest, saab otsida KOVi nime järgi.
 
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/89e2122b-af9a-4bd6-805c-8c36dd7983b8)
 
