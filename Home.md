@@ -1,1 +1,1 @@
-Welcome to the prygi_sort_1 wiki!
+Tere tulemast prygi_sort_1 vikisse!
