@@ -19,3 +19,15 @@ Päeva analüüs:
 * Hakkasime erinevaid rakenduse vaateid planeerima 
 * Tutvusime Figmaga, alustasime disainiga 
 
+
+
+-----------------------------------------------------------------
+Pilte analüüsist ja              mõttetööst
+:--------------------------------------------------:
+![image](https://github.com/4avik/prygi_sort_1/assets/91154227/7a55e115-b004-4462-91fc-7427f8054e95)
+![image](https://github.com/4avik/prygi_sort_1/assets/91154227/88228a61-f69f-4a98-84b0-f11b088be8be)
+![image](https://github.com/4avik/prygi_sort_1/assets/91154227/89e2122b-af9a-4bd6-805c-8c36dd7983b8)
+
+
+
+-------------------------------------------
