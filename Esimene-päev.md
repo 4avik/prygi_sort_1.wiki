@@ -25,8 +25,24 @@ Päeva analüüs:
 Pilte analüüsist ja              mõttetööst
 :--------------------------------------------------:
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/7a55e115-b004-4462-91fc-7427f8054e95)
+
+* Tõime lauale erinevad ideed, mida antud teemas võiks käsitleda, esimese sõela läbinud teemad tegime väiksemateks juppideks.
+* Sorteerimise põhimõtted, reeglid, teadlikkus
+* Eestis pole toimivat äppi prügi sorteerijale (RagnCycle ei toimi osades android telefonides, juba mitu aastat arendusjärgus olev projekt).
+* Valdadel on erinevad eeskirjad jäätmekäitluseks
+* Prügivedajate lehtedel olevad sorteerimisjuhendid on ebaühtlased, vasturääkivad, erineva tasemega.
+
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/88228a61-f69f-4a98-84b0-f11b088be8be)
+
+* Äpis peaks olema otsing konkreetse toote pakendi kohta, otsustasime jätta ainult toidupakendid.
+* Tulevikus võiks olla seotud ka QR koodiga, ilmselt vajaks see seadusemuudatust.
+* Üldine nimekiri eri jäätmeliikide sorteerimise kohta, kust inimene saab ise otsida, mida konkreetselt vaja utiliseerida on.
+* Lisada juurde lingid KOVide jäätmekäitluseeskirjadest
+
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/89e2122b-af9a-4bd6-805c-8c36dd7983b8)
+
+* Oleks vaja lihtsalt kasutatavat äppi, millest saaks aru nii vanaema kui laps.
+
 
 
 
