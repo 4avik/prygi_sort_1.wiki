@@ -1,18 +1,22 @@
-Kokku saamine kell 08:30
+Saime kokku kell 08:30
 
-Kavas: Disain + arendus
+Teise päeva analüüs:
 
-Alustasime disainiga, teeme mobiilivaate.
+* Alustasime disainiga, tegime mobiilivaate
 
-Search bar, burger menu, linkidega list.
+* Õppisime Figmat kasutama
 
-Värvivalik paigas.
+* Tegime search bar´i, burger menu, linkidega list´i
 
-Koodi kirjutamine. (vue)
+* Koostasime värvivaliku
 
-Canvas jäätmete ikoonide suuruse muutmine, png failid svg´ks.
+* Kirjutasime koodi (vue)
 
-Erinevate vaadete lisamine + selle jaoks vajaliku info otsimine.
+* Muutsime Canvas jäätmete ikoonide suurusi ja muutsime png failid svg failideks, et jääks parem kvaliteet
 
-Toodete lisamine search bar´i.
+* Analüüsisime, mis info peaks erinevatel vaadetel olema
+
+* Lisasime veel erinevaid vaateid ning otsisime infot selle jaoks
+
+* Otsisime erinevate toodete kohta infot ja lisasime need search bar´i
 
