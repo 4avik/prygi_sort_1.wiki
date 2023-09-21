@@ -41,6 +41,7 @@ Pilte analüüsist ja              mõttetööst
 * Üldine nimekiri eri jäätmeliikide sorteerimise kohta, kust inimene saab ise otsida, mida konkreetselt vaja utiliseerida on (nt kuhu viia akud, diivan, eterniit jne).
 * Inimese asukoha järgi saaks äpp soovitada lähimaid jäätmejaamu, taarapunkte, avalikke konteinereid jne.
 * Lisada juurde lingid KOVide jäätmekäitluseeskirjadest, saab otsida KOVi nime järgi.
+* Keeruline märgistus konteineritel, juhendites, pakenditel, võiks lisada juurde märgistuse selgitused.
 
 ![image](https://github.com/4avik/prygi_sort_1/assets/91154227/89e2122b-af9a-4bd6-805c-8c36dd7983b8)
 
