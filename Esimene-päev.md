@@ -10,7 +10,7 @@ Päeva analüüs:
 * Tutvusime üksteisega
 * Valisime teema
 * Tegime GitHubi repository
-* Valisime üthse suhtluskanali, milleks on Slack
+* Valisime ühtse suhtluskanali, milleks on Slack
 * Analüüsisime valitud teemat ja probleeme, mis sellega seonduvad
 * Tegime jooniseid tahvlile, samal ajal ühiselt teema kohta arutades
 * Otsisime infot erinevatest allikatest
