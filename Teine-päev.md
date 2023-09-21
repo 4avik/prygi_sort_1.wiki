@@ -7,3 +7,5 @@ Alustasime disainiga, teeme mobiilivaate.
 Search bar, burger menu, linkidega list.
 
 Värvivalik paigas.
+
+Koodi kirjutamine.
