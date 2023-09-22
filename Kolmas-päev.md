@@ -2,4 +2,8 @@ Saime kokku kell 10:00
 
 Kolmanda päeva analüüs:
 
-* Lisafunktsioon kasutajatele: toodete lisamise võimalus.
+* Tegime lisafunktsiooni kasutajatele: toodete lisamise võimalus
+
+* Täiustasime värvivalikut
+
+* Lisasime Figmas piirkondade info alla materjali
