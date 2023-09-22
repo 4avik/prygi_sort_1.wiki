@@ -1,4 +1,4 @@
-Kogunesime kell 10.00
+Saime kokku kell 10:00
 
 Kolmanda päeva analüüs:
 
