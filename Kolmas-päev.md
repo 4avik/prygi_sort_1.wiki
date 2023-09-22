@@ -1,1 +1,1 @@
-*
+* Lisafunktsioon kasutajatele: toodete lisamise võimalus.
