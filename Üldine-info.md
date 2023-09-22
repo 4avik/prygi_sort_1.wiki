@@ -7,4 +7,4 @@ Lisainfot kooli kasutajalt:
 [1. projekt - Prügi sorteerimine / Beebi ja väikelapse esmaabi](https://github.com/kuressaareametikool/tarkvaraprojektid#1-projekt---pr%C3%BCgi-sorteerimine--beebi-ja-v%C3%A4ikelapse-esmaabi)
 
 ## Selle projekti eesmärk
-Selle projekti peamised eesmärgid on Tarkvara projekti idee analüüs, planeerimine, visuaalide loomine, toimiva rakenduse loomine ja tutvustada esmakursuslastele, kuidas peaks reaalne projekti loomine mõnes firmas endast kujutama. Lisaks on suur osa sellel projektil planeerimise ja analüüsimise õppimisel. 
+Selle projekti peamine eesmärk on tutvustada esmakursuslastele, kuidas peaks reaalne projekti loomine mõnes firmas endast kujutama. Lisaks on suur osa sellel projektil planeerimise ja analüüsimise õppimisel. 
